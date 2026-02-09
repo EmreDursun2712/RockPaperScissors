@@ -1,92 +1,32 @@
-# rock-paper-scissors-gui
+# ✊✋✌️ Rock Paper Scissors (PyQt5 GUI)
 
-Rock Paper Scissors is a desktop game built with Python and PyQt5 using a clean
-`src/` package layout. Core game rules live in a pure logic module, while the
-GUI uses timer and property animations for responsive gameplay.
+This is a desktop Rock Paper Scissors game built with Python and PyQt5.  
+It features a clean UI, round animation feel, and simple score tracking.
 
-## Features
+## 🧠 What It Does
+- Lets you play Rock / Paper / Scissors against the computer  
+- Computer picks a random move each round  
+- Shows the result (win / lose / tie)  
+- Tracks score for both sides  
+- Reset button to clear the score  
 
-- PyQt5 desktop GUI with cross-platform layout
-- Throw animation (both hands move inward and bounce back)
-- QTimer-based shuffle animation for computer choice
-- Reveal fade animation for final computer choice
-- Emoji-only move display
-- Score tracking and safe mid-round reset
-- `python -m rps` entry point
+## 🧩 Tech Stack
+- Python 3.11+  
+- PyQt5  
 
-## Requirements
+## 🚀 Run it yourself
+    git clone https://github.com/EmreDursun2712/RockPaperScissors.git
+    cd RockPaperScissors
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -e .
+    python -m rps
 
-- Python 3.11+
-- PyQt5
+## 🧾 Example
+- You click: Rock  
+- Computer chooses: Scissors  
+- Result: You win 🔥  
+- Score updates instantly  
 
-## Setup
-
-1. Create and activate a virtual environment:
-   - macOS/Linux:
-     ```bash
-     python3 -m venv .venv
-     source .venv/bin/activate
-     ```
-   - Windows (PowerShell):
-     ```powershell
-     py -m venv .venv
-     .venv\Scripts\Activate.ps1
-     ```
-2. Install the app:
-   ```bash
-   pip install -e .
-   ```
-
-## Run
-
-```bash
-python -m rps
-```
-
-## Development
-
-Install development dependencies:
-
-```bash
-pip install -e ".[dev]"
-```
-
-Run checks:
-
-```bash
-ruff check .
-black --check .
-pytest
-```
-
-## Build
-
-Install build tooling:
-
-```bash
-pip install -e ".[build]"
-```
-
-Build with PyInstaller:
-
-```bash
-python scripts/build.py
-```
-
-Package release zip:
-
-```bash
-python scripts/package_release.py
-```
-
-## Release
-
-Tag and push a release:
-
-```bash
-git tag v0.3.1
-git push --tags
-```
-
-The GitHub Release workflow builds artifacts on macOS, Windows, and Linux, then
-attaches zipped outputs from `dist-release/` to the tag release.
+### 🧑‍💻 Author
+**[Emre Dursun](https://github.com/EmreDursun2712)**
