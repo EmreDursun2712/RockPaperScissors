@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rock-paper-scissors-gui"
+version = "0.3.1"
+description = "Rock Paper Scissors desktop app with a PyQt5 animated shuffle reveal."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Rock Paper Scissors GUI contributors" }]
+dependencies = ["PyQt5>=5.15"]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6.0", "black>=24.0.0", "pytest>=8.0.0"]
+build = ["pyinstaller>=6.0"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E203"]
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
