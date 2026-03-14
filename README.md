@@ -1,20 +1,20 @@
-# ✊✋✌️ Rock Paper Scissors (PyQt5 GUI)
+#  Rock Paper Scissors (PyQt5 GUI)
 
 This is a desktop Rock Paper Scissors game built with Python and PyQt5.  
 It features a clean UI, round animation feel, and simple score tracking.
 
-## 🧠 What It Does
+##  What It Does
 - Lets you play Rock / Paper / Scissors against the computer  
 - Computer picks a random move each round  
 - Shows the result (win / lose / tie)  
 - Tracks score for both sides  
 - Reset button to clear the score  
 
-## 🧩 Tech Stack
+##  Tech Stack
 - Python 3.11+  
 - PyQt5  
 
-## 🚀 Run it yourself
+##  Run it yourself
     git clone https://github.com/EmreDursun2712/RockPaperScissors.git
     cd RockPaperScissors
     python3 -m venv .venv
@@ -22,11 +22,11 @@ It features a clean UI, round animation feel, and simple score tracking.
     pip install -e .
     python -m rps
 
-## 🧾 Example
+##  Example
 - You click: Rock  
 - Computer chooses: Scissors  
-- Result: You win 🔥  
+- Result: You win   
 - Score updates instantly  
 
-### 🧑‍💻 Author
+###  Author
 **[Emre Dursun](https://github.com/EmreDursun2712)**
